@@ -4,7 +4,7 @@ excerpt: "A presentation pitching CVENT's services to a potential buyer, highlig
 collection: portfolio
 course: "MKTG 4554: Principles of Professional Selling"
 term: "Fall 2026"
-date: 2026-09-02
+date: 2026-10-24
 ---
 
 <!-- ============================================================ -->
