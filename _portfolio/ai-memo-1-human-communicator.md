@@ -1,8 +1,8 @@
 ---
-title: "AI Analysis Memo 1: What a Human Communicator Brings"
-excerpt: "A landscape analysis memo making the case for the human communicator in an AI-shaped hiring market."
+title: "CVENT Discovery Call Presentation"
+excerpt: "A presentation pitching CVENT's services to a potential buyer, highlighting key features and what made CVENT different from others."
 collection: portfolio
-course: "CMST 4714: The Human Communicator in an Era of AI"
+course: "MKTG 4554: Principles of Professional Selling"
 term: "Fall 2026"
 date: 2026-09-02
 ---
