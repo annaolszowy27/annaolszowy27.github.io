@@ -12,9 +12,8 @@ date: 2026-11-04
 <!-- WITH YOUR OWN PROJECT CONTENT.                               -->
 <!-- ============================================================ -->
 
-**Assignment:** AI Analysis Memo 3 — Broken Artifact Diagnosis
-**Submitted:** November 4, 2026
-**Audience:** Communications Director, regional transit authority
+**Assignment:** Chevy Photography 
+**Audience:** Recipients of photos, including subject and anyone they decided to share them with, others on social media when using photos to promote the business 
 
 ---
 
