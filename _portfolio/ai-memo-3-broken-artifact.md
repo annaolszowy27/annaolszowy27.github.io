@@ -1,9 +1,9 @@
 ---
-title: "AI Analysis Memo 3: Broken Artifact Diagnosis"
-excerpt: "A professional memo diagnosing an AI-generated crisis communication failure using encoding/decoding and intentio algorithmi."
+title: "Chevy Photography Gallery"
+excerpt: "A website showcasing photos I take under my small photography business, Chevy Photography. I mainly focus on graduation style photos and have a great time making people feel great during such big accomplishments."
 collection: portfolio
-course: "CMST 4714: The Human Communicator in an Era of AI"
-term: "Fall 2026"
+course: "Personal Business"
+term: "Fall 2025-Present"
 date: 2026-11-04
 ---
 
