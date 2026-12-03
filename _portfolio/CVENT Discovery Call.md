@@ -22,7 +22,7 @@ date: 2026-10-24
 
 ## Summary
 
-For this assignment [link to jawn](/files/paper2.pdf) I analyzed a real conflict from my first campus job, in the
+For this assignment [link to jawn](/files/CVENT.pdf) I analyzed a real conflict from my first campus job, in the
 dining hall, between myself and a shift lead over how closing-shift tasks were being
 divided. Using the dual-concerns model of conflict styles (competing, avoiding,
 accommodating, compromising, collaborating), I traced how my own default style
