@@ -19,6 +19,8 @@ date: 2026-10-24
 ---
 
 
+[CVENT Presentation Slides](http:CVENT.pdf)
+
 ## Summary
 
 For this assignment I analyzed a real conflict from my first campus job, in the
@@ -61,7 +63,7 @@ what intention I actually had versus what a reader would reasonably decode.
 
 ---
 
-## View My CVENT Presentation
+
 
 
 
