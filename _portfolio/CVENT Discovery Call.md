@@ -58,6 +58,19 @@ a vocabulary for your own patterns, which is the precondition for changing them.
 that same self-diagnostic habit now when I look at my own drafts in CMST 4714, asking
 what intention I actually had versus what a reader would reasonably decode.
 
-<!-- ============================================================ -->
-<!-- END OF EXAMPLE.                                              -->
-<!-- ============================================================ -->
+
+---
+
+## View My CVENT Presentation
+
+<a href="/CVENT.pdf" target="_blank">
+  Click here to view my CVENT presentation (PDF)
+</a>
+
+<embed
+  src="/CVENT.pdf"
+  width="100%"
+  height="600px"
+  type="application/pdf">
+</embed>
+
