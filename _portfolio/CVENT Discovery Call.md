@@ -18,6 +18,9 @@ date: 2026-10-24
 
 ---
 
+[CVENT Presentation Slides](https://annaolszowy27.github.io/CVENT.pdf)
+
+
 ## Summary
 
 For this assignment I analyzed a real conflict from my first campus job, in the
