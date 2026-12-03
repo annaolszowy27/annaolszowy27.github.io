@@ -63,14 +63,5 @@ what intention I actually had versus what a reader would reasonably decode.
 
 ## View My CVENT Presentation
 
-<a href="/CVENT.pdf" target="_blank">
-  Click here to view my CVENT presentation (PDF)
-</a>
 
-<embed
-  src="/CVENT.pdf"
-  width="100%"
-  height="600px"
-  type="application/pdf">
-</embed>
 
