@@ -18,8 +18,6 @@ date: 2026-10-24
 
 ---
 
-[CVENT Presentation Slides](https://annaolszowy27.github.io/CVENT.pdf?utm_source=chatgpt.com)
-
 
 ## Summary
 
