@@ -62,6 +62,8 @@ what intention I actually had versus what a reader would reasonably decode.
 
 ---
 
+[link to jawn](CVENT.pdf)
+
 
 
 
