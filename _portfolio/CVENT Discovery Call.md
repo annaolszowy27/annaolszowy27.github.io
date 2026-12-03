@@ -19,7 +19,6 @@ date: 2026-10-24
 ---
 
 
-[CVENT Presentation Slides](http:CVENT.pdf)
 
 ## Summary
 
