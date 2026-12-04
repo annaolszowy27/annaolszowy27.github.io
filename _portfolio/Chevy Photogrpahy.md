@@ -11,5 +11,5 @@ date: 2026-11-04
 
 ---
 
-<img width="1365" height="2048" alt="IMG_9931" src="https://github.com/user-attachments/assets/5b29ca02-993f-4f91-a347-b7e6b05bafc6" />
+<img width="1300" height="2048" alt="IMG_9931" src="https://github.com/user-attachments/assets/5b29ca02-993f-4f91-a347-b7e6b05bafc6" />
 
