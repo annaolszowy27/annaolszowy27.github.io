@@ -24,6 +24,9 @@ date: 2025-10-15
 
 ---
 
+**About the Assignment**
+
+
 **Reflection** *(added for portfolio)*
 
 The hardest part of this presentation was the distinction between *intentio lectoris*
