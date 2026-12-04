@@ -21,6 +21,7 @@ date: 2026-10-24
 [CVENT Presentation Slides](/files/CVENT.pdf) 
 
 ---
+**About The Assignment**
 
 For this group assignment, we were given a company to role-play as and appeal to a potential buyer. The potential buyer in this scenario was our course instructor and our roles were the company's representatives. The company assigned to our group was CVENT, a leading event management software that's purpose is to help plan conventions, meetings, or other forms of large gatherings. The purpose of this assignment was to practice interacting with a client, selling the brand or product, and generating interest in buying. 
 
