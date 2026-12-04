@@ -34,14 +34,9 @@ The purpose of this assignment was to get hands-on experience in creating a flye
 
 ---
 
-**Reflection** *(added for portfolio)*
+**Reflection** 
 
-The hardest part of this presentation was the distinction between *intentio lectoris*
-and the algorithmic model of *intentio lectoris*. Hall gives you the tools to see that
-preferred readings are constructed — but he is writing about television producers and
-audiences, not about a system that constructs a model of the audience from behavioral
-traces and then routes content to match that model. Van Dijck's platform logic is what
-closes the gap: the algorithm is not reading the room, it is engineering the room.
+I enjoyed this class and assignment immensely, since I learn better when I am able to act out concepts such as this. It was interesting being able to understand the process and gain important skills such as email marketing. My minor before I had to switch was Digital Marketing and I enjoyed every class under that concentration, especially Intro to Digital Marketing. We did a semester long simulation, acting out a CRM and learning what is needed to increase sales and engagement. If I had to pick a favorite class out of my four years at Virginia Tech, that might make the top of the list. It was a class that just clicked and I was able to do really well in, finishing top five in the simulation. If I had to recommend the class to someone, I would instantly, giving it five stars. Assignments such as this flyer and the simulation immersed everyone in the life of a digital marketer, giving me the expertise to put on my resume. 
 
 <!-- ============================================================ -->
 <!-- END OF EXAMPLE.                                              -->
