@@ -27,6 +27,7 @@ This assignment was for my Media Writing class and our last paper of the semeste
 
 I chose to do my final investigative piece on how Virginia Tech is expanding in numbers, but is subsequently affecting the town as well. Virginia Tech doesn't have enough on-campus housing, so most have to move off-campus after their freshman year. This means apartments, townhomes, or houses are flooding with thousands of people every year and creates a very competitive market. Because of this, rent prices are increasing every year and is becoming hard to maintain for college students. I interviewed a landlord in Blacksburg, Blacksburg's vice mayor, and a student at Virginia Tech living off-campus. Having different perspectives and knowledge of the situation gave the paper depth. 
 
+---
 
 **Reflection** 
 
