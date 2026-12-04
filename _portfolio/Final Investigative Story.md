@@ -18,11 +18,14 @@ date: 2024-12-11
 
 ---
 
-[Final Story](/files/FinalInvestigativestory.pdf)
+**[Final Story](/files/FinalInvestigativestory.pdf)**
 
 ---
 
-**Reflection** *(added for portfolio)*
+This assignment was for my Media Writing class and our last paper of the semester. It was a culmination of all we had learned over the last four months and was designed to put all of our new skills to use. An investigative story is a form of writing, a news report, that uncovers the details to an issue or grievance. It requires critical thinking, selective word choices, and being unbiased. Remaining neutral while reporting on an issue can be difficult because it means avoiding persuasive kinds of words. 
+
+
+**Reflection** 
 
 This was the first project where "know your audience" stopped being a slogan and
 became a set of decisions I had to defend to a real client who would use my work. The
