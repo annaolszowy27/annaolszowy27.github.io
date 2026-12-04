@@ -15,11 +15,11 @@ date: 2026-10-28
 **Assignment:** *Intentio Algorithmi* Framework Presentation
 **Presented:** October 28, 2026
 **Format:** Marp deck, published to GitHub Pages
-**Slides:** [View presentation](file:///Users/annaolszowy/Downloads/%F0%9F%A7%98%E2%80%8D%E2%99%80%EF%B8%8FNeed%20some%20self-care%3F%20NEW%20yoga%20classes%20this%20month%20ONLY!.html)
 
 ---
 
-[Link to Flyer](file:///Users/annaolszowy/Downloads/%F0%9F%A7%98%E2%80%8D%E2%99%80%EF%B8%8FNeed%20some%20self-care%3F%20NEW%20yoga%20classes%20this%20month%20ONLY!.html)
+[🧘‍♀️Need some self-care? NEW yoga classes this month ONLY! 2.pdf](https://github.com/user-attachments/files/35856133/Need.some.self-care.NEW.yoga.classes.this.month.ONLY.2.pdf)
+
 
 ---
 
