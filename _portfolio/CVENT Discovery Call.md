@@ -32,7 +32,7 @@ We had a total of 9 slides and the discussion took about 7 minutes. Overall, it 
 
 **Reflection** 
 
-This assignment was very helpful in the sense that it taught me how to be better at thinking on my feet. It was key to actively listen to the buyer in order to have a successful presentation. Working on those kinds of skills and learning how to be better at presenting from the side of sales was challenging but rewarding when it was all said and done. 
+This assignment was very helpful in the sense that it taught me how to be better at thinking on my feet. It was key to actively listen to the buyer in order to have a successful presentation. Working on those kinds of skills and learning how to be better at presenting from the side of sales was challenging but rewarding when it was all said and done. Not knowing the background of the buyer or any real details meant we needed to be completely focused and paying attention to even the slightest of details. While I have always been pretty comfortable at public speaking, this presentation made me very nervous, since I wasn't quite sure what to expect. I felt as though I learned a lot about my minor, Professional Sales, through this assignment and got a taste at what prepping for a pitch like that potentially could look like. 
 
 ---
 
