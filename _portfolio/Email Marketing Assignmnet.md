@@ -1,4 +1,3 @@
-<img width="602" height="217" alt="pic yoga" src="https://github.com/user-attachments/assets/acb3b00b-a002-482a-a1dd-a0bf98e9a2e4" />
 ---
 title: "Email Marketing Flyer"
 excerpt: "A Marp presentation applying the four-intention framework to streaming recommendation systems."
