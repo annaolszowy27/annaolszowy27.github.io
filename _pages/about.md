@@ -21,7 +21,7 @@ This portfolio cover some of the work I am most proud of over the last couple of
 Since being at Virginia Tech, I have learned a lot about myself. For example, working at HokieVision over the last two years has opened my eyes to the possibilities of working in sports. I have always had a passion for athletics but now knowing there are so many different types of ways to get involved has been a game changer. The knowledge I have acquired since working there is unimaginable, but it wouldn’t be the same if I hadn’t learned from my communication classes. Being an active listener, working hard, wanting to learn, and paying attention have all contributed to my success as a production assistant. The experiences and appreciation I have for my time at Virginia Tech is indescribable, but I’m hoping a bit of it comes across in this portfolio and my work. 
 
 
-## What I bring
+## What Do I Bring?
 
 Alongside my coursework, I have spent two years as a writer and content coordinator for
 a regional nonprofit focused on housing equity, and I interned for a summer with a
