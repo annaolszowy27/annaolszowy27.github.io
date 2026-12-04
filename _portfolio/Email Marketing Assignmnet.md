@@ -2,9 +2,9 @@
 title: "Email Marketing Flyer"
 excerpt: "A Marp presentation applying the four-intention framework to streaming recommendation systems."
 collection: portfolio
-course: "CMST 4714: The Human Communicator in an Era of AI"
-term: "Fall 2026"
-date: 2026-10-28
+course: "MKTG 3164: Intro to Digital Marketing"
+term: "Fall 2025"
+date: 2025-10-15
 ---
 
 <!-- ============================================================ -->
@@ -14,6 +14,7 @@ date: 2026-10-28
 
 **Assignment:** Email Marketing Practice
 **Submitted:** October 15, 2025
+**Audience:** Instructor and all classes of Intro to Digital Marketing
 
 ---
 
