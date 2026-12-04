@@ -20,6 +20,9 @@ date: 2024-12-11
 
 **[Final Story](/files/FinalInvestigativestory.pdf)**
 
+<img width="2800" height="1570" alt="bburg apartment" src="https://github.com/user-attachments/assets/171202a8-736e-46b1-8671-3672174b4988" />
+
+
 ---
 **About The Assignment**
 
