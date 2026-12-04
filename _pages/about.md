@@ -25,12 +25,7 @@ Since being at Virginia Tech, I have learned a lot about myself. For example, wo
 I have developed many skills and attributes since my freshman year at Virginia Tech including knowledge of Adobe Lightroom, email marketing, digital marketing, public speaking, and different styles of writing. I am able to understand SEO and Content Optimization as well as being Inbound Marketing and Email Marketing certified. I am a hard worker, dependable, collaborative, and passionate. My current job has also given me skills in live television broadcasting on networks such as ACCN and ESPN channels. I have worked in positions such as camera operator, replay, scorebug, technical director, assistant director, and director. From this I have learned how to think quickly, problem-solve, and adapt to fast-paced environments.
 ## This portfolio
 
-The work below is organized chronologically by academic year, from my first public
-speaking course as a freshman to the AI analysis memos and presentation I produced this
-fall in CMST 4714. None of it is a polished final product — each piece is a document of
-thinking in progress at a particular point in my education, and read together they are
-meant to show development, not just a final semester's output. The revision history of
-this repository shows how the CMST 4714 pieces specifically developed.
+The work below is organized alphabetically, listing the five works I decided to include in this portfolio. They are some of the assignments I worked long hours on or felt like they deserved to be recognized. All of these assignments are the final product and what I turned in, presented, or showed to my class. 
 
 <!-- ============================================================ -->
 <!-- END OF EXAMPLE. START YOUR OWN ABOUT PAGE ABOVE THIS LINE.  -->
