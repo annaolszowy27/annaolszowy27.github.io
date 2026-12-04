@@ -21,30 +21,12 @@ date: 2026-10-24
 [CVENT Presentation Slides](/files/CVENT.pdf) 
 
 
-I analyzed a real conflict from my first campus job, in the
-dining hall, between myself and a shift lead over how closing-shift tasks were being
-divided. Using the dual-concerns model of conflict styles (competing, avoiding,
-accommodating, compromising, collaborating), I traced how my own default style
-—avoiding, because I was new and didn't want to seem difficult—actually prolonged the
-conflict rather than resolving it.
+For this group assignment, we were given a company to role-play as and appeal to a potential buyer. The potential buyer in this scenario was our course instructor and our roles were the company's representatives. The company assigned to our group was CVENT, a leading event management software that's purpose is to help plan conventions, meetings, or other forms of large gatherings. The purpose of this assignment was to practice interacting with a client, selling the brand or product, and generating interest in buying. 
 
-The paper walks through three stages:
+The main topics we needed to get across throughout the presentation were: what are CVENT's features, what makes them different, and why CVENT is the right company for the buyer. One of the main focuses of this assignment included asking the potential client questions about their business, work habits, processes, or any other specific inquires that could provide us more information. The more we knew about the client, the better we could sell to them by making it more personalized. 
 
-1. **What happened.** A factual account of two closing shifts where task division felt
-   unequal, and how each of us communicated (or failed to communicate) about it.
-2. **Style diagnosis.** I identified my own avoiding style and my shift lead's
-   competing style, and explained — using course concepts on power and relational
-   history — why those two styles combined to escalate rather than resolve the issue.
-3. **What collaborating would have looked like.** A rewritten version of the
-   conversation I should have had in week one, applying active listening and
-   interest-based (not position-based) framing.
 
-## Key concept applied
 
-The paper leans on the distinction between **content conflict** (the actual task
-division) and **relationship conflict** (what the disagreement implied about respect
-and standing on the team) — a distinction I had not had language for before this
-course, despite having lived through plenty of both kinds of conflict already.
 
 ---
 
