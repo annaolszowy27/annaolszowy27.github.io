@@ -18,7 +18,7 @@ date: 2026-10-28
 
 ---
 
-[Email Flyer](/files/Reading Pane.pdf)
+[Email Flyer](/files/ReadingPane.pdf)
 
 
 ---
