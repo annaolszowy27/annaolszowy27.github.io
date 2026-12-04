@@ -21,6 +21,7 @@ date: 2024-12-11
 **[Final Story](/files/FinalInvestigativestory.pdf)**
 
 ---
+**About The Assignment**
 
 This assignment was for my Media Writing class and our last paper of the semester. It was a culmination of all we had learned over the last four months and was designed to put all of our new skills to use. An investigative story is a form of writing, a news report, that uncovers the details to an issue or grievance. It requires critical thinking, selective word choices, and being unbiased. Remaining neutral while reporting on an issue can be difficult because it means avoiding persuasive kinds of words. The layout of an investigative story includes a hook to start with, making the reader want to know what the rest of the article is about. Next is the nut graph where I stated the issue at hand and the bigger picture. Then, give context or needed background information and present the evidence. The report finishes with a conclusion of all the findings and reiterates what the paper was about. One of the most important factors of this assignment were the interviews of people directly involved with the issue. 
 
