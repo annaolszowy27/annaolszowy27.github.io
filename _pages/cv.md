@@ -57,12 +57,12 @@ B.A. Major in Communication, Minor in Professional Sales
 
 ## Coursework Represented in This Portfolio
 
-- CMST 4714: The Human Communicator in an Era of AI (Senior, Fall 2026)
-- CMST 4544: Public Relations Campaigns (Junior, Spring 2026)
-- CMST 3614: Organizational Communication (Junior, Fall 2025)
-- CMST 3054: Digital Media Writing (Sophomore, Fall 2024)
-- CMST 2074: Interpersonal Communication (Freshman, Spring 2024)
-- CMST 1016: Introduction to Public Speaking (Freshman, Fall 2023)
+- MKTG 4554: Principles of Professional Selling, Fall 2026
+- MKTG 3164: Intro to Digital Marketing, Fall 2025
+- COMM 2034: Visual Media, Spring 2025
+- COMM 2024: Media Writing, Fall 2024 
+- Personal Business, Chevy Photography, Fall 2025-Present
+
 
 
 
