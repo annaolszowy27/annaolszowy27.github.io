@@ -25,21 +25,14 @@ For this group assignment, we were given a company to role-play as and appeal to
 
 The main topics we needed to get across throughout the presentation were: what are CVENT's features, what makes them different, and why CVENT is the right company for the buyer. One of the main focuses of this assignment included asking the potential client questions about their business, work habits, processes, or any other specific inquires that could provide us more information. The more we knew about the client, the better we could sell to them by making it more personalized. 
 
-
+We had a total of 9 slides and the discussion took about 7 minutes. Overall, it went well and we provided the necessary information to help make CVENT seem more appealing. Asking questions tailored to the buyer throughout helped in achieving the point of the project which was to practice real-world, hands-on professional selling. 
 
 
 ---
 
-**Reflection** *(added for portfolio)*
+**Reflection** 
 
-This is the first paper in my coursework where I analyzed my own communication
-behavior instead of someone else's. It felt uncomfortable to write "I avoided this
-conflict and made it worse" in an assignment I was being graded on. But it's also the
-first time I understood that communication theory isn't just descriptive — it gives you
-a vocabulary for your own patterns, which is the precondition for changing them. I use
-that same self-diagnostic habit now when I look at my own drafts in CMST 4714, asking
-what intention I actually had versus what a reader would reasonably decode.
-
+This assignment was very helpful in the sense that it taught me how to be better at thinking on my feet. It was key to actively listen to the buyer in order to have a successful presentation. Working on those kinds of skills and learning how to be better at presenting from the side of sales was challenging but rewarding when it was all said and done. 
 
 ---
 
