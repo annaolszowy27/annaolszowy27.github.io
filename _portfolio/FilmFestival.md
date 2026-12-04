@@ -1,10 +1,10 @@
 ---
-title: "Chevy Photography Gallery"
-excerpt: "A website showcasing photos I take under my small photography business, Chevy Photography. I mainly focus on graduation style photos and have a great time making people feel great during such big accomplishments."
+title: "Film Festival Video"
+excerpt: "A video promoting a local event in Blacksburg, focusing on a storyline and interviewing attendees to get personal insights into the event."
 collection: portfolio
-course: "Personal Business"
-term: "Fall 2025-Present"
-date: 2026-11-04
+course: "COMM 2034: Visual Media"
+term: "Spring 2025"
+date: 2025-4-18
 ---
 
 
