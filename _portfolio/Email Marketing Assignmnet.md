@@ -1,6 +1,6 @@
 ---
 title: "Email Marketing Flyer"
-excerpt: "A Marp presentation applying the four-intention framework to streaming recommendation systems."
+excerpt: "A flyer showcasing email marketing skills and components, promoting a fictional event at War Memorial Gym and including the neccesary details."
 collection: portfolio
 course: "MKTG 3164: Intro to Digital Marketing"
 term: "Fall 2025"
