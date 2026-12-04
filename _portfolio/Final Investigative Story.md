@@ -18,7 +18,7 @@ date: 2024-12-11
 
 ---
 
-[Final Story](/files/FinalInvestigativeStory.pdf)
+[Final Story](/files/FinalInvestigativestory.pdf)
 
 ---
 
