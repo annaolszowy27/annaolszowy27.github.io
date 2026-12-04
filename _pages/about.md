@@ -22,14 +22,7 @@ Since being at Virginia Tech, I have learned a lot about myself. For example, wo
 
 ## What Do I Bring?
 
-Alongside my coursework, I have spent two years as a writer and content coordinator for
-a regional nonprofit focused on housing equity, and I interned for a summer with a
-mid-size marketing agency where I watched a content team adopt AI drafting tools and
-spend more time editing for tone than they had previously spent writing. Both
-experiences show up directly in this portfolio: as course projects that used them as
-real case studies, and as the practical experience that keeps my theoretical arguments
-honest.
-
+I have developed many skills and attributes since my freshman year at Virginia Tech including knowledge of Adobe Lightroom, email marketing, digital marketing, public speaking, and different styles of writing. I am able to understand SEO and Content Optimization as well as being Inbound Marketing and Email Marketing certified. I am a hard worker, dependable, collaborative, and passionate. My current job has also given me skills in live television broadcasting on networks such as ACCN and ESPN channels. I have worked in positions such as camera operator, replay, scorebug, technical director, assistant director, and director. From this I have learned how to think quickly, problem-solve, and adapt to fast-paced environments.
 ## This portfolio
 
 The work below is organized chronologically by academic year, from my first public
