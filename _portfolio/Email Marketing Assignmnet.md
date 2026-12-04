@@ -21,6 +21,8 @@ date: 2026-10-28
 
 [Link to Flyer](file:///Users/annaolszowy/Downloads/%F0%9F%A7%98%E2%80%8D%E2%99%80%EF%B8%8FNeed%20some%20self-care%3F%20NEW%20yoga%20classes%20this%20month%20ONLY!.html)
 
+---
+
 **Reflection** *(added for portfolio)*
 
 The hardest part of this presentation was the distinction between *intentio lectoris*
