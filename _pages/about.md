@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "About"
+title: "About Me and My Time at Virginia Tech"
 author_profile: true
 redirect_from:
   - /about/
@@ -12,7 +12,6 @@ redirect_from:
 <!-- WITH YOUR OWN CONTENT. DO NOT SUBMIT ROBIN HOKIE'S WORDS.    -->
 <!-- ============================================================ -->
 
-**About Me and My Time at Virginia Tech** 
 
 My name is Anna Olszowy and I am currently a senior at Virginia Tech, majoring in Communication and minoring in Professional Sales, set to graduate in May 2027. I am from Norfolk, Virginia but was born in San Diego, moving around a lot because my dad was in the military. I grew up a Hokie since my mom attended school here and haven’t regretted my decision once over the last four years. The last four years have flown by as I have grown not only as an individual, but as a student too. Skills and tools I’ve gained through my education will stay with me as I choose a career path post-graduation. 
 
