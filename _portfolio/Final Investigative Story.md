@@ -1,10 +1,10 @@
 ---
-title: "Digital Campaign Plan: Blacksburg Housing Equity Coalition"
-excerpt: "A social media content campaign built for a real nonprofit client in my digital media writing course."
+title: "Final Investigative Story"
+excerpt: "An investigative story that highlighted an issue in the local area, focused on Virginia Tech's growth and the housing issue it is creating in Blacksburg for those living off-campus."
 collection: portfolio
-course: "CMST 3054: Digital Media Writing"
+course: "COMM 2024: Media Writing"
 term: "Fall 2024"
-date: 2024-11-20
+date: 2024-12-11
 ---
 
 <!-- ============================================================ -->
