@@ -7,4 +7,4 @@ term: "Fall 2025-Present"
 date: 2026-11-04
 ---
 
-[name](https://www.flickr.com/people/205161798@N05/)
+[Chevy Photography Website](https://www.flickr.com/people/205161798@N05/)
