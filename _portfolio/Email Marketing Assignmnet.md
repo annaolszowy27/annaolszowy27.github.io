@@ -12,9 +12,8 @@ date: 2026-10-28
 <!-- WITH YOUR OWN PROJECT CONTENT.                               -->
 <!-- ============================================================ -->
 
-**Assignment:** *Intentio Algorithmi* Framework Presentation
-**Presented:** October 28, 2026
-**Format:** Marp deck, published to GitHub Pages
+**Assignment:** Email Marketing Practice
+**Submitted:** October 15, 2025
 
 ---
 
