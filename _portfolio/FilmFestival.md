@@ -7,7 +7,7 @@ term: "Spring 2025"
 date: 2025-4-18
 ---
 
-[Film Festival Video](https://youtu.be/wZ6iK0_CDKs)
+**[Film Festival Video](https://youtu.be/wZ6iK0_CDKs)**
 
 ---
 <img width="1512" height="848" alt="ella greta" src="https://github.com/user-attachments/assets/6776cb18-10fa-40e7-80fe-d98df637f645" />
