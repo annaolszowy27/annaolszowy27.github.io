@@ -12,9 +12,9 @@ date: 2026-10-24
 <!-- WITH YOUR OWN PROJECT CONTENT.                               -->
 <!-- ============================================================ -->
 
-**Assignment:** Applied Conflict Style Analysis (1,500 words)
-**Submitted:** April 15, 2024
-**Audience:** Course instructor and peer reviewers
+**Assignment:** Discovery Call 
+**Submitted:** October 24, 2026
+**Audience:** Course instructor and classmates
 
 ---
 
