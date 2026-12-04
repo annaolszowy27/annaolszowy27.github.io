@@ -9,7 +9,10 @@ date: 2026-11-04
 
 [Chevy Photography Website](https://www.flickr.com/people/205161798@N05/)
 
+<img width="2048" height="1349" alt="IMG_0402" src="https://github.com/user-attachments/assets/240fb2f1-1a6a-40c4-b2e6-2891ad5c4d25" />
+
+
 ---
 
-<img width="1900" height="1300" alt="IMG_9931" src="https://github.com/user-attachments/assets/5b29ca02-993f-4f91-a347-b7e6b05bafc6" />
+
 
