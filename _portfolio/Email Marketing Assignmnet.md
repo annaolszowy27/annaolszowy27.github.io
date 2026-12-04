@@ -18,7 +18,7 @@ date: 2026-10-28
 
 ---
 
-[🧘‍♀️Need some self-care? NEW yoga classes this month ONLY! 2.pdf](https://github.com/user-attachments/files/35856133/Need.some.self-care.NEW.yoga.classes.this.month.ONLY.2.pdf)
+[Email Flyer](/files/Reading Pane.pdf)
 
 
 ---
