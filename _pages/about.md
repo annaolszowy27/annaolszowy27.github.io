@@ -12,25 +12,14 @@ redirect_from:
 <!-- WITH YOUR OWN CONTENT. DO NOT SUBMIT ROBIN HOKIE'S WORDS.    -->
 <!-- ============================================================ -->
 
-I am a senior in the School of Communication at Virginia Tech, concentrating in
-strategic communication and digital media, set to graduate in May 2027. This portfolio
-covers my full four years in the major — from my first public speaking course as a
-freshman through CMST 4714: The Human Communicator in an Era of AI, the capstone-style
-course I am finishing this semester. It exists to answer a question I first ran into as
-an eighteen-year-old annoyed at my own Instagram feed, long before I had the vocabulary
-for it: what does a human communicator actually do that an AI cannot?
+**About Me and My Time at Virginia Tech** 
 
-My short answer, after four years of coursework and, this semester, sitting with
-Shannon and Weaver, Escarpit, Hall, and Eco: a human communicator does not just
-transmit information. She produces meaning in a specific social and historical context,
-for a specific reader, in full awareness that her words will be interpreted,
-reinterpreted, and — now — processed by systems that have their own intentions about
-what content should reach which audience.
+My name is Anna Olszowy and I am currently a senior at Virginia Tech, majoring in Communication and minoring in Professional Sales, set to graduate in May 2027. I am from Norfolk, Virginia but was born in San Diego, moving around a lot because my dad was in the military. I grew up a Hokie since my mom attended school here and haven’t regretted my decision once over the last four years. The last four years have flown by as I have grown not only as an individual, but as a student too. Skills and tools I’ve gained through my education will stay with me as I choose a career path post-graduation. 
 
-That last part is what CMST 4714 calls *intentio algorithmi*. Understanding it does not
-make me pessimistic about my field. It makes me clearer about what I am actually being
-hired to do — and looking back at my earlier coursework, I can see I was circling this
-question long before I had a name for it.
+This portfolio cover some of the work I am most proud of over the last couple of years, including final papers, presentations, and videos. Being a Communication major means dabbling in a little bit of everything; whether it’s video editing, interviewing, writing, or public speaking. As a Professional Sales minor, I have learned about CRMs, marketing, sales, persuading, pitching, design, and much more. These subjects combined have given me everything I need to be successful after graduation, in whatever field I end up in. 
+
+Since being at Virginia Tech, I have learned a lot about myself. For example, working at HokieVision over the last two years has opened my eyes to the possibilities of working in sports. I have always had a passion for athletics but now knowing there are so many different types of ways to get involved has been a game changer. The knowledge I have acquired since working there is unimaginable, but it wouldn’t be the same if I hadn’t learned from my communication classes. Being an active listener, working hard, wanting to learn, and paying attention have all contributed to my success as a production assistant. The experiences and appreciation I have for my time at Virginia Tech is indescribable, but I’m hoping a bit of it comes across in this portfolio and my work. 
+
 
 ## What I bring
 
